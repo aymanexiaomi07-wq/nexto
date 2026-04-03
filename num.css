@@ -1,0 +1,60 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background:#635e5e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.container {
+    text-align: center;
+    width: 320px;
+}
+
+.title {
+    background: #ffffff;
+    color: #3b82f6;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #ffffff;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    background: #2f6df6;
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1e4fd1;
+}
+
+.ticket-btn {
+    margin-top: 10px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0.5px;
+    border-radius: 20px;
+    font-size: 15px;
+    text-decoration: none;
+}

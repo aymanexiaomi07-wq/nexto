@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background:  #635e5e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 600px;
+    text-align: center;
+}
+
+/* Title */
+.title {
+    display: inline-block;
+    background: #f0f0f0;
+    padding: 10px 25px;
+    border-radius: 25px;
+    color: #5a5a9f;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Header */
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    background: #f0f0f0;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* Rows */
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+/* Number */
+.num {
+    background: #f0f0f0;
+    padding: 10px 20px;
+    border-radius: 20px;
+    width: 80px;
+    text-align: center;
+}
+
+/* Service */
+.service {
+    flex: 1;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Status */
+.status {
+    background: #1eea6f;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: #004d1f;
+    font-size: 14px;
+}
